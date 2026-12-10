@@ -1,0 +1,24 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+        "fileHash": "sha256-59486860f926074b07d8dd96fbdef944ef9c5f6f8a3bd7633c7e12e6f9ad38be",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/princelevrai7-beep/mes-plugins",
+        "fileSize": 17041,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "TonPseudo"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Cartoon"
+        ],
+        "version": 1,
+        "internalName": "ArchiveProvider",
+        "description": "Films, dessins anim\u00e9s et s\u00e9ries libres de droits depuis Internet Archive",
+        "url": "https://raw.githubusercontent.com/princelevrai7-beep/mes-plugins/builds/ArchiveProvider.cs3",
+        "name": "ArchiveProvider"
+    }
+]
