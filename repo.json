@@ -1,0 +1,8 @@
+{
+  "name": "Mes plugins",
+  "description": "Plugins CloudStream de princelevrai7-beep",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/princelevrai7-beep/mes-plugins/builds/plugins.json"
+  ]
+}
